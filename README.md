@@ -138,4 +138,18 @@ Some versions need you to connect your own GitHub OAuth app. It takes about two 
 
 ---
 
+## Step by step: bring in your existing business records
+
+A new BI Scroll database starts empty. If you already have records in a MASTER `.txt` file:
+
+- **From GitHub (private repositories work too):** sign in first under **Synchronization > Sign in
+  with GitHub**, then go to **Reports > Import MASTER database from GitHub**, check the account,
+  repository, branch and file path, and click **Download and import**.
+- **From your computer:** go to **Reports > Import legacy MASTER database (.txt)** and pick the file.
+
+Businesses already in BI Scroll are skipped, never overwritten. Each profile has its own database,
+so import into every profile that needs the records.
+
+---
+
 <p align="center"><img src="assets/dashboard.png" alt="The BI Scroll dashboard" width="760"></p>
