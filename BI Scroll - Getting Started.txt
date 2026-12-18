@@ -1,0 +1,123 @@
+BI SCROLL - GETTING STARTED
+===========================
+
+This guide covers the two things most people set up first:
+  1. Your app lock (password, recovery code and 4-digit PIN)
+  2. Syncing your BI Scroll data between computers through a private GitHub repository
+
+Everything you store in BI Scroll is encrypted on your computer. Nothing is sent anywhere
+unless you turn on syncing or AI research yourself.
+
+
+PART 1: SET UP YOUR APP LOCK
+----------------------------
+
+The first time you open BI Scroll it walks you through three short steps.
+
+Step 1. Create a password
+  - Type a password of at least 10 characters that mixes letters with numbers or symbols.
+  - Type it again in "Confirm password" and click "Create encrypted scroll".
+  - This password protects your data. You won't need it every day, but keep it safe.
+
+Step 2. Save your recovery code
+  - BI Scroll shows a code like ABCD-EFGH-JKLM-NPQR-STUV.
+  - Write it down or save it in a password manager. It is shown only once.
+  - It's the only way back in if you ever forget your password.
+  - Tick "I have saved my recovery code somewhere safe" and click "Next: choose your PIN".
+
+Step 3. Choose your 4-digit PIN
+  - Tap or type 4 digits, then enter the same 4 digits again to confirm.
+  - BI Scroll opens. From now on you unlock it with this PIN.
+
+Unlocking day to day
+  - Type your 4 digits on the keypad (or on your keyboard). The app opens as soon as the
+    fourth digit is in.
+  - BI Scroll locks itself after a period of inactivity, and Ctrl+L (Cmd+L on Mac) locks it
+    straight away. You can change the timing in Settings > Security > Automatic lock.
+
+If you get the PIN wrong
+  - After each wrong PIN you'll see how many tries are left.
+  - After 5 wrong PINs in a row the PIN is switched off for safety. Unlock with your password
+    instead, and BI Scroll will ask you to choose a new PIN.
+  - You can always click "Use password instead" on the lock screen.
+
+Changing your PIN later
+  - Go to Settings > Security > PIN > Change PIN, enter the new 4 digits twice and click Save PIN.
+
+Forgot your password?
+  - On the password screen click "Forgot password? Use recovery code", enter your recovery code
+    and choose a new password.
+
+Good to know
+  - Your PIN only works on the computer where you set it. On a new computer you set up a new
+    password and PIN.
+  - If you lose both your password and your recovery code, your data can't be opened. Nobody,
+    including the makers of BI Scroll, can unlock it for you.
+
+
+PART 2: SYNC YOUR DATA THROUGH A PRIVATE GITHUB REPOSITORY
+----------------------------------------------------------
+
+Syncing keeps the same business records on several computers. Everything is encrypted with
+your sync passphrase before it leaves your computer, so GitHub only ever stores scrambled
+data. BI Scroll will only sync to a PRIVATE repository.
+
+What you need
+  - A free GitHub account (https://github.com/signup).
+  - A sync passphrase you'll use on every computer. It is different from your app password.
+
+On your first computer
+  1. Open BI Scroll and click "Synchronization" in the left menu.
+  2. Under "Sync method" choose "Private GitHub repository".
+  3. Click "Set passphrase". Type a strong passphrase twice and click Save.
+     Write it down: you'll need the exact same passphrase on every other computer, and if it's
+     lost your synced copy can't be opened (the data on your computer is not affected).
+  4. Click "Sign in with GitHub".
+       - Keep the repository name "bi-scroll-sync" or type another name.
+         If it doesn't exist yet, BI Scroll creates it as a private repository in your account.
+       - Click Continue. BI Scroll shows a short code and a link.
+       - Open the link (https://github.com/login/device), sign in to GitHub if asked,
+         type the code and click "Authorize".
+       - Go back to BI Scroll. The window closes by itself once GitHub confirms.
+  5. Click "Sync now". Your data is encrypted and uploaded.
+  6. Optional: under "Automatic sync" choose how often BI Scroll should sync by itself.
+
+On each other computer
+  1. Install BI Scroll and set up its own password, recovery code and PIN (Part 1).
+  2. Go to Synchronization and choose "Private GitHub repository".
+  3. Click "Set passphrase" and enter the SAME passphrase you used on the first computer.
+  4. Click "Sign in with GitHub" and use the SAME GitHub account and repository name.
+  5. Click "Sync now". Your records download and from then on stay in step.
+
+If the sign-in window asks for an "OAuth app Client ID"
+  Some versions of BI Scroll need you to connect your own GitHub "OAuth app". It takes about
+  two minutes and you only do it once:
+    1. On GitHub click your profile picture > Settings > Developer settings > OAuth Apps >
+       New OAuth App.
+    2. Fill in:
+         Application name:            BI Scroll
+         Homepage URL:                https://github.com/G33l0/Get-BI-Scroll
+         Authorization callback URL:  https://github.com/login/device
+       (BI Scroll doesn't use these addresses, but GitHub asks for them.)
+    3. Click "Register application", tick "Enable Device Flow" and click "Update application".
+    4. Copy the Client ID (it starts with Ov23li). You don't need a client secret.
+    5. Paste the Client ID into BI Scroll's sign-in window and carry on from step 4 above.
+  Use the same Client ID on all your computers.
+
+If two computers change the same record
+  - BI Scroll keeps the newest change and lists the clash under Synchronization > Conflicts,
+    so you can pick the version you want.
+
+Don't want to use GitHub?
+  - Choose "Shared folder" as the sync method instead and pick the same folder on every
+    computer, for example inside Dropbox, OneDrive, Google Drive or iCloud Drive.
+    Set the same sync passphrase on each computer. No GitHub account is needed.
+
+Backups
+  - BI Scroll makes an encrypted backup before each sync. You can also make one any time on
+    the Synchronization page under Backups.
+
+
+NEED HELP?
+----------
+Downloads, updates and this guide: https://github.com/G33l0/Get-BI-Scroll
